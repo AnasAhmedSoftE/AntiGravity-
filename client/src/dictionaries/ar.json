@@ -1,0 +1,41 @@
+{
+    "common": {
+        "title": "مدir بيانات الزفاف",
+        "submit": "تقديم طلب",
+        "adminLogin": "دخول المسؤول",
+        "dashboard": "لوحة التحكم",
+        "logout": "تسجيل خروج",
+        "language": "اللغة"
+    },
+    "home": {
+        "welcome": "مرحبًا بكم في مدير بيانات الزفاف",
+        "noRequests": "لا توجد طلبات زفاف معتمدة بعد.",
+        "date": "التاريخ",
+        "location": "الموقع",
+        "details": "التفاصيل"
+    },
+    "submit": {
+        "title": "تقديم طلب زفاف",
+        "coupleNames": "أسماء الزوجين",
+        "weddingDate": "تاريخ الزفاف",
+        "location": "الموقع",
+        "email": "بريدك الإلكتروني",
+        "details": "تفاصيل إضافية",
+        "submitBtn": "إرسال",
+        "success": "شكرًا لك! تم تقديم طلبك للمراجعة من قبل المسؤول."
+    },
+    "admin": {
+        "loginTitle": "دخول المسؤول",
+        "email": "البريد الإلكتروني",
+        "password": "كلمة المرور",
+        "loginBtn": "دخول",
+        "dashboardTitle": "لوحة تحكم المسؤول",
+        "status": "الحالة",
+        "actions": "إجراءات",
+        "approve": "قبول",
+        "reject": "رفض",
+        "pending": "قيد الانتظار",
+        "approved": "مقبول",
+        "rejected": "مرفوض"
+    }
+}

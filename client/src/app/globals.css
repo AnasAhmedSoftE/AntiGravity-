@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --primary: #2563eb;
+        --primary-dark: #1e40af;
+        --success: #10b981;
+        --warning: #f59e0b;
+        --danger: #ef4444;
+        --text: #1f2937;
+        --text-light: #6b7280;
+        --bg: #f9fafb;
+        --border: #e5e7eb;
+    }
+
+    body {
+        font-family: 'Inter', 'Cairo', sans-serif;
+        color: var(--text);
+        background: var(--bg);
+    }
+
+    [dir="rtl"] {
+        font-family: 'Cairo', 'Inter', sans-serif;
+    }
+}
+
+@layer components {
+
+    /* Clean Card */
+    .card {
+        @apply bg-white rounded-xl shadow-sm border border-gray-200 p-6 transition-shadow hover:shadow-md;
+    }
+
+    /* Primary Button */
+    .btn-primary {
+        @apply px-6 py-3 bg-blue-600 text-white rounded-lg font-medium hover:bg-blue-700 active:bg-blue-800 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2;
+    }
+
+    .btn-primary:disabled {
+        @apply opacity-50 cursor-not-allowed;
+    }
+
+    /* Secondary Button */
+    .btn-secondary {
+        @apply px-6 py-3 bg-gray-100 text-gray-700 rounded-lg font-medium hover:bg-gray-200 active:bg-gray-300 transition-colors duration-200;
+    }
+
+    /* Success Button */
+    .btn-success {
+        @apply px-4 py-2 bg-green-600 text-white rounded-md font-medium hover:bg-green-700 transition-colors text-sm;
+    }
+
+    /* Danger Button */
+    .btn-danger {
+        @apply px-4 py-2 bg-red-600 text-white rounded-md font-medium hover:bg-red-700 transition-colors text-sm;
+    }
+
+    /* Input Fields */
+    .input {
+        @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-shadow duration-200;
+    }
+
+    [dir="rtl"] .input {
+        text-align: right;
+    }
+
+    /* Status Badges */
+    .badge {
+        @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+    }
+
+    .badge-pending {
+        @apply bg-yellow-100 text-yellow-800;
+    }
+
+    .badge-approved {
+        @apply bg-green-100 text-green-800;
+    }
+
+    .badge-rejected {
+        @apply bg-red-100 text-red-800;
+    }
+}

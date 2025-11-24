@@ -1,0 +1,41 @@
+{
+    "common": {
+        "title": "Wedding Data Manager",
+        "submit": "Submit Request",
+        "adminLogin": "Admin Login",
+        "dashboard": "Dashboard",
+        "logout": "Logout",
+        "language": "Language"
+    },
+    "home": {
+        "welcome": "Welcome to Wedding Data Manager",
+        "noRequests": "No approved wedding requests yet.",
+        "date": "Date",
+        "location": "Location",
+        "details": "Details"
+    },
+    "submit": {
+        "title": "Submit Wedding Request",
+        "coupleNames": "Couple Names",
+        "weddingDate": "Wedding Date",
+        "location": "Location",
+        "email": "Your Email",
+        "details": "Additional Details",
+        "submitBtn": "Submit",
+        "success": "Thank you! Your request has been submitted for review by the administrator."
+    },
+    "admin": {
+        "loginTitle": "Admin Login",
+        "email": "Email",
+        "password": "Password",
+        "loginBtn": "Login",
+        "dashboardTitle": "Admin Dashboard",
+        "status": "Status",
+        "actions": "Actions",
+        "approve": "Approve",
+        "reject": "Reject",
+        "pending": "PENDING",
+        "approved": "APPROVED",
+        "rejected": "REJECTED"
+    }
+}

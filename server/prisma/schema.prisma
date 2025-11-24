@@ -1,0 +1,28 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id       Int    @id @default(autoincrement())
+  email    String @unique
+  password String
+}
+
+model WeddingRequest {
+  id              Int      @id @default(autoincrement())
+  coupleNames     String
+  weddingDate     DateTime
+  location        String
+  submittedByEmail String
+  details         String?
+  status          String   @default("PENDING")
+  createdAt       DateTime @default(now())
+}
